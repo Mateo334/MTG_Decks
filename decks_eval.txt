@@ -1,0 +1,6 @@
+['Count:', 60, 'Cost:', 5.56, 'Arcane Aerialists.txt']
+['Count:', 72, 'Cost:', 176.79, 'Deck - Mono-Red Prowess.txt']
+['Count:', 72, 'Cost:', 230.81, 'Standard_Gruul_Aggro_by_PierrePoilievre2025.txt']
+['Count:', 60, 'Cost:', 17.95, 'Arcane Aerialists.txt']
+['Count:', 72, 'Cost:', 155.25, 'Deck - Mono-Red Prowess.txt']
+['Count:', 72, 'Cost:', 204.15, 'Standard_Gruul_Aggro_by_PierrePoilievre2025.txt']
